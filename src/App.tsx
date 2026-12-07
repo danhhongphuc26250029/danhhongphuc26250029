@@ -146,16 +146,16 @@ export default function App() {
 
             <div className="shrink-0 rounded-xl border border-slate-200 bg-white px-4 py-3 text-xs text-slate-700">
               <div className="font-semibold text-slate-900">
-                Nguyễn Bích Diệp
+                Danh Hồng Phúc
               </div>
               <div className="mt-0.5 font-mono text-slate-600 tabular-nums">
-                MSSV: 26250036 · Lớp: 262501
+                MSSV: 26250029 · Lớp: 262501
               </div>
               <div className="mt-0.5 text-slate-600">
                 Khoa Điều dưỡng, Trường Đại học Gia Định
               </div>
               <div className="mt-0.5 text-slate-500">
-                nguyenbichdiep1004@gmail.com
+                phuc125689@gmail.com
               </div>
             </div>
           </div>
@@ -201,11 +201,11 @@ export default function App() {
             </span>
             <span aria-hidden="true"> · </span>
             <span>
-              Nguyễn Bích Diệp (MSSV: 26250036 · Lớp: 262501 · Khoa Điều dưỡng, Trường Đại học Gia Định · nguyenbichdiep1004@gmail.com)
+              Danh Hồng Phúc (MSSV: 26250029 · Lớp: 262501 · Khoa Điều dưỡng, Trường Đại học Gia Định · phuc125689@gmail.com)
             </span>
           </div>
           <div className="text-slate-500">
-            Copyright © 2026 Nguyễn Bích Diệp · Chỉ mang tính tham khảo giáo dục, không thay thế chỉ định y tế.
+            Copyright © 2026 Danh Hồng Phúc · Chỉ mang tính tham khảo giáo dục, không thay thế chỉ định y tế.
           </div>
         </div>
       </footer>

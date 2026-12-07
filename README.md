@@ -46,11 +46,11 @@ npm run dev
 4. **Vercel** sẽ tự động phát hiện commit mới và triển khai lại (Auto-Deploy) sau 1–2 phút.
 
 ## 7. Thông tin liên hệ của nhà phát triển
-- **Họ và tên:** Nguyễn Bích Diệp
-- **MSSV:** 26250036 – Lớp: 262501
+- **Họ và tên:** Danh Hồng Phúc
+- **MSSV:** 26250029 – Lớp: 262501
 - **Đơn vị:** Khoa Điều dưỡng, Trường Đại học Gia Định
-- **Email:** nguyenbichdiep1004@gmail.com
+- **Email:** phuc125689@gmail.com
 - **GitHub:** https://github.com/<username>
 
 ## 8. Thông tin về bản quyền
-Copyright © 2026 Nguyễn Bích Diệp. Dự án được phát hành theo giấy phép **MIT License** phục vụ mục đích học tập và nghiên cứu. *Lưu ý: Mọi thông tin do AI cung cấp chỉ mang tính chất tham khảo giáo dục, không thay thế chẩn đoán hay chỉ định của nhân viên y tế.*
+Copyright © 2026 Danh Hồng Phúc. Dự án được phát hành theo giấy phép **MIT License** phục vụ mục đích học tập và nghiên cứu. *Lưu ý: Mọi thông tin do AI cung cấp chỉ mang tính chất tham khảo giáo dục, không thay thế chẩn đoán hay chỉ định của nhân viên y tế.*
