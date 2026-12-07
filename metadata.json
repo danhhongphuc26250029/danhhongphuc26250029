@@ -1,0 +1,6 @@
+{
+  "name": "PharmaCheck — Trợ lý Tương tác Thuốc",
+  "description": "Trợ lý Tra cứu & Cảnh báo Tương tác Thuốc dành cho sinh viên Dược, tích hợp cơ sở dữ liệu dược lý NIH RxNorm, OpenFDA và phân tích dược sĩ lâm sàng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
